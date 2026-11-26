@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth Ledger — a household budget site for the Alvarez family: track income and spending, plan each month, and watch savings goals grow.">
+<title>Hearth Ledger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text"><strong>Hearth Ledger</strong><small>Household budget · The Alvarez family</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/planner" data-nav="planner">Monthly planner</a>
+      <a href="#/insights" data-nav="insights">Insights</a>
+    </nav>
+    <div class="month-picker">
+      <label for="month-select">Month</label>
+      <select id="month-select" aria-label="Choose a month"></select>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Hearth Ledger</strong> — a household budget kept by hand, in the open. Every figure on this site
+    belongs to the Alvarez family's example budget for November 2026; add your own transactions and the numbers move with them.</p>
+    <p class="fineprint">Runs entirely in your browser from its own files. Nothing you enter leaves this device.</p>
+  </div>
+</footer>
+</body>
+</html>
